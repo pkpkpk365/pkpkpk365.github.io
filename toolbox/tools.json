@@ -22,5 +22,9 @@
   {
     "name": "股票买卖数量分析工具",
     "folder": "stock_trading_analysis"
-  }
+  },
+  {
+    "name": "小学已学汉字查询工具",
+    "folder": "children_learned_word"
+  } 
 ]
